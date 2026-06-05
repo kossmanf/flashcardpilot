@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+  <!-- Copyright (c) 2026 Fabian Kossmann. Created by Fabian Kossmann and released under the MIT License. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a9ad9" />
+      <stop offset="100%" stop-color="#4cc49d" />
+    </linearGradient>
+    <linearGradient id="cardgrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f2f4f8" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="260" rx="24" fill="url(#bg)" />
+  <g transform="translate(60, 42)">
+    <rect x="0" y="0" width="260" height="168" rx="18" fill="url(#cardgrad)" stroke="#c1d7ef" stroke-width="3" />
+    <line x1="28" y1="48" x2="210" y2="48" stroke="#4a6e91" stroke-width="10" stroke-linecap="round" />
+    <line x1="28" y1="92" x2="170" y2="92" stroke="#4a6e91" stroke-width="10" stroke-linecap="round" />
+    <line x1="28" y1="136" x2="128" y2="136" stroke="#4a6e91" stroke-width="10" stroke-linecap="round" />
+    <path d="M224 126 L264 86 L288 110 L248 150 Z" fill="#f6b745" stroke="#d48a2d" stroke-width="4" />
+    <rect x="250" y="80" width="12" height="48" rx="3" fill="#d48a2d" />
+  </g>
+  <text x="320" y="120" font-family="Segoe UI, Arial, sans-serif" font-size="42" fill="#ffffff" font-weight="700">FlashcardPilot</text>
+  <text x="320" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#e5f4fb">Your flashcard toolbox</text>
+</svg>
