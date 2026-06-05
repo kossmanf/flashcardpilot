@@ -85,9 +85,9 @@ class FlashcardPilotApp(QMainWindow):
         toolbar = QHBoxLayout()
 
         btn_load = QPushButton("Load PDF")
-        btn_prev = QPushButton("â† Previous")
+        btn_prev = QPushButton("Previous")
         self.btn_reveal = QPushButton("Reveal")
-        btn_next = QPushButton("Next â†’")
+        btn_next = QPushButton("Next")
         btn_pen = QPushButton("Pen")
         btn_eraser = QPushButton("Eraser")
         btn_clear = QPushButton("Clear")
